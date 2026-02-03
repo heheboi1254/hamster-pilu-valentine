@@ -1,0 +1,8 @@
+{
+  "name": "Hamster asks Pilu",
+  "short_name": "Valentine 💘",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fff1f2",
+  "theme_color": "#f472b6"
+}

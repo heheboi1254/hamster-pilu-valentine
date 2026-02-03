@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=0"/>
+  <title>Hamster & Beaver 💌</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+
+<main id="app">
+
+    <section class="card active intro-card" id="intro">
+  <h1 class="intro-title">
+    Helewwww Bobr <span class="wave">🦫</span>
+  </h1>
+
+  <div class="letter glass">
+    <p>
+      Somewhere between dumbo hamster headlines and loud little newspapers of the Time of K&C, between jokes, apologies, plans, and dreams, we built such a cute world together. we laughed through farm animals like moo moo and shaggy-maggy, held each other also through tired days and low nights, learned how deeply we can miss each other again and choose each other every time. we planned weekends and weekdays, christmas lights, birthdays, and now even a tiny website made of love(for you).
+    </p>
+
+    <div class="divider">✦ ✦ ✦</div>
+
+    <p class="soft">
+      I really wanted to ask you this in person…<br>
+      but since I couldn’t, I made this little place<br>
+      just for you.
+    </p>
+
+    <p class="memory">
+      But first, let's walk down memory lane, like you did with me in Thane...
+    </p>
+  </div>
+
+  <button class="primary cta-glow" id="btn-to-gallery">
+    Walk with me 🐾
+  </button>
+</section>
+
+  <!-- <section class="card active" id="intro">
+    <h1>Helewwww Bobr 🦫</h1>
+    <div class="letter">
+      <p>
+        Somewhere between dumbo hamster headlines and loud little newspapers of the Time of K&C, between jokes, apologies, plans, and dreams, we built such a cute world together. we laughed through farm animals like moo moo and shaggy-maggy, held each other also through tired days and low nights, learned how deeply we can miss each other again and choose each other every time. we planned weekends and weekdays, christmas lights, birthdays, and now even a tiny website made of love(for you).
+        we built a cute world. I want to ask you something special.
+      </p>
+      <p>
+        I really wanted to ask you this in person…
+        but since I couldn’t, I made this little place
+        just for you.
+      </p>
+      <p>
+        But first, let's walk down memory lane, like you did with me in Thane...
+      </p>
+    </div>
+    <button class="primary" id="btn-to-gallery">Walk with me 🐾</button>
+  </section> -->
+
+  <section class="card" id="gallery">
+    <h2>Our Little World 🌍</h2>
+    
+    <div class="carousel">
+      <img src="assets/image1.jpg" alt="Memory 1">
+      <img src="assets/image2.jpg" alt="Memory 2">
+      <img src="assets/image3.jpg" alt="Memory 3">
+      <img src="assets/image4.jpg" alt="Memory 4">
+    </div>
+
+    <p class="caption">Swipe to see us ✨</p>
+    <button class="primary" id="btn-to-game1">Go to the River 🌊</button>
+  </section>
+
+  <section class="card" id="game-river">
+    <h2>Level 1: The River</h2>
+    <p class="instructions">Drag Bobr left/right to catch 22 hearts!</p>
+    
+    <div class="game-ui river-theme">
+      <div class="score-board">
+        <span>❤️ <span id="scoreVal">0</span></span>
+        <div class="progress-container">
+          <div class="progress-fill" id="loveProgress"></div>
+        </div>
+      </div>
+      <canvas id="riverCanvas"></canvas>
+    </div>
+  </section>
+
+  <section class="card" id="game-burrow">
+    <h2>Level 2: The Burrow</h2>
+    <p class="instructions">Rotate the pipes to connect Pilu to Bobr!</p>
+    
+    <div class="game-ui burrow-theme">
+      <div class="tunnel-grid" id="tunnelGrid">
+        </div>
+    </div>
+    <div id="tunnel-msg" class="hidden-msg">Tunnel Connected! ✅</div>
+  </section>
+
+    <section class="card" id="game-chase">
+    <h2>Level 3: The Loud Newspaper</h2>
+    <p class="instructions">Dodge the falling newspapers! Catch 5 Seeds!</p>
+    <div class="game-ui chase-theme">
+        <div class="score-board">
+        <span id="chase-lives">❤️❤️❤️</span>
+        <span>🌻 <span id="seedVal">0</span>/5</span>
+        </div>
+        <canvas id="chaseCanvas"></canvas>
+    </div>
+    </section>
+
+  <section class="card" id="question">
+    <div class="couple-img">
+        <img src="assets/hamster.svg" class="float-h">
+        <img src="assets/beaver.svg" class="float-b">
+    </div>
+    <h2>You made it! 💗</h2>
+    <p>We connected the river to the burrow. Now for the real question...</p>
+    <br>
+    <h1 class="big-q">Will you be my Valentine? 💘</h1>
+
+    <div class="buttons">
+        <button class="primary" id="yesBtn">Yes! 🥰</button>
+        <button class="secondary" id="noBtn">No</button>
+    </div>
+  </section>
+
+  <div class="modal" id="modal">
+    <div class="modal-box">
+      <h1>YAYYYY! 🎉</h1>
+      <p>Hamster ass shaky shaky</p>
+      <p>🦫❤️🐹<br>Brek!!!</p>
+    </div>
+  </div>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
